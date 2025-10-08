@@ -1,0 +1,38 @@
+para mac o linux: 
+# 1) Crear entorno
+python3 -m venv .venv
+
+# 2) Activar
+source .venv/bin/activate
+
+# 3) Actualizar pip (opcional pero recomendado)
+python -m pip install --upgrade pip
+
+# 4) Instalar dependencias
+pip install -r requirements.txt   # si existe
+# o, si no tenés requirements.txt:
+pip install pygame
+
+windows;
+# 1) Crear entorno
+python -m venv .venv
+
+# 2) Activar
+.\.venv\Scripts\activate
+
+# 3) Actualizar pip (opcional)
+python -m pip install --upgrade pip
+
+# 4) Instalar dependencias
+pip install -r requirements.txt   # si existe
+# o:
+pip install pygame
+
+Para desactivar el entorno virtual:
+deactivate
+
+▶️ Ejecutar el juego
+
+Desde la raíz del proyecto (donde está main.py) y con el entorno activado:
+
+python main.py
